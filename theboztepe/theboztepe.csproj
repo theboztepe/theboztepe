@@ -99,6 +99,18 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Content\bootstrap-grid.css" />
+    <Content Include="Content\bootstrap-grid.min.css" />
+    <Content Include="Content\bootstrap-reboot.css" />
+    <Content Include="Content\bootstrap-reboot.min.css" />
+    <Content Include="Content\bootstrap.css" />
+    <Content Include="Content\bootstrap.min.css" />
+    <Content Include="Content\font-awesome.css" />
+    <Content Include="Content\font-awesome.min.css" />
+    <Content Include="Content\preloader.css" />
+    <Content Include="Content\preloader.min.css" />
+    <Content Include="Content\Site.css" />
+    <Content Include="Content\styles.css" />
     <Content Include="Global.asax" />
     <Content Include="Scripts\bootbox.js" />
     <Content Include="Scripts\bootbox.min.js" />
@@ -191,6 +203,12 @@
     <Content Include="Scripts\esm\popper.js.map" />
     <Content Include="Scripts\esm\popper-utils.min.js.map" />
     <Content Include="Scripts\esm\popper-utils.js.map" />
+    <Content Include="Content\bootstrap-grid.css.map" />
+    <Content Include="Content\bootstrap-grid.min.css.map" />
+    <Content Include="Content\bootstrap-reboot.css.map" />
+    <Content Include="Content\bootstrap-reboot.min.css.map" />
+    <Content Include="Content\bootstrap.css.map" />
+    <Content Include="Content\bootstrap.min.css.map" />
     <None Include="Scripts\jquery-3.3.1.intellisense.js" />
     <Content Include="Scripts\jquery-3.3.1.js" />
     <Content Include="Scripts\jquery-3.3.1.min.js" />
@@ -268,6 +286,30 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="App_Data\" />
+    <Folder Include="Assets\blog\" />
+    <Folder Include="Assets\dateformat\" />
+    <Folder Include="Assets\freelance\css\" />
+    <Folder Include="Assets\freelance\img\portfolio\" />
+    <Folder Include="Assets\freelance\js\" />
+    <Folder Include="Assets\freelance\mail\" />
+    <Folder Include="Assets\freelance\scss\base\" />
+    <Folder Include="Assets\freelance\scss\components\" />
+    <Folder Include="Assets\freelance\scss\layout\" />
+    <Folder Include="Assets\freelance\vendor\bootstrap\js\" />
+    <Folder Include="Assets\freelance\vendor\fontawesome-free\css\" />
+    <Folder Include="Assets\freelance\vendor\fontawesome-free\webfonts\" />
+    <Folder Include="Assets\freelance\vendor\jquery-easing\" />
+    <Folder Include="Assets\freelance\vendor\jquery\" />
+    <Folder Include="Assets\image\" />
+    <Folder Include="Assets\sweetalert2\dist\" />
+    <Folder Include="Assets\sweetalert2\src\enhancers\" />
+    <Folder Include="Assets\sweetalert2\src\instanceMethods\" />
+    <Folder Include="Assets\sweetalert2\src\staticMethods\" />
+    <Folder Include="Assets\sweetalert2\src\utils\dom\renderers\" />
+    <Folder Include="Content\DataTables\css\" />
+    <Folder Include="Content\DataTables\images\" />
+    <Folder Include="Content\DataTables\swf\" />
+    <Folder Include="Content\themes\base\images\" />
     <Folder Include="Models\" />
   </ItemGroup>
   <ItemGroup>
