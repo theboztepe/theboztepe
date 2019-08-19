@@ -159,6 +159,7 @@
     <Content Include="Assets\image\avatar1.png" />
     <Content Include="Assets\image\dawn-desktop-wallpaper-evening-1612351.jpg" />
     <Content Include="Assets\image\filos.png" />
+    <Content Include="Assets\image\filos2.png" />
     <Content Include="Assets\image\firewatch-landscape-forest-minimalistic.jpg" />
     <Content Include="Assets\image\images.png" />
     <Content Include="Assets\image\notfill.png" />
@@ -597,6 +598,7 @@
     <Content Include="fonts\fontawesome-webfont.woff" />
     <Content Include="fonts\fontawesome-webfont.woff2" />
     <Content Include="fonts\FontAwesome.otf" />
+    <None Include="Properties\PublishProfiles\theboztepe - Web Deploy.pubxml" />
     <None Include="Scripts\jquery-3.3.1.intellisense.js" />
     <Content Include="Scripts\jquery-3.3.1.js" />
     <Content Include="Scripts\jquery-3.3.1.min.js" />
